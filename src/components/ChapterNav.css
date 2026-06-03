@@ -1,0 +1,74 @@
+.chapter-nav {
+  position: sticky;
+  top: 64px;
+  z-index: 90;
+  background: var(--color-surface-soft);
+  border-bottom: 1px solid var(--color-hairline);
+  padding: var(--spacing-lg) 0;
+}
+
+.chapter-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.chapter-nav-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xxs);
+}
+
+.chapter-label {
+  color: var(--color-muted);
+}
+
+.chapter-title {
+  margin: 0;
+}
+
+.chapter-meta {
+  color: var(--color-muted);
+}
+
+.page-indicator {
+  margin-left: var(--spacing-xs);
+}
+
+.chapter-nav-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.chapter-picker-btn {
+  white-space: nowrap;
+}
+
+.nav-group {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+@media (max-width: 768px) {
+  .chapter-nav-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chapter-nav-controls {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .nav-group {
+    width: 100%;
+  }
+
+  .nav-group button {
+    flex: 1;
+  }
+}

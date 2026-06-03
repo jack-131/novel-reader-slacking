@@ -1,0 +1,74 @@
+.novel-reader {
+  flex: 1;
+}
+
+.reader-hero {
+  padding-top: var(--spacing-xxl);
+  padding-bottom: var(--spacing-xxl);
+}
+
+.reader-hero-title {
+  margin: var(--spacing-md) 0;
+}
+
+.reader-hero-desc {
+  max-width: 560px;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-muted);
+}
+
+.reader-hero-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.content-blocks {
+  display: flex;
+  flex-direction: column;
+}
+
+.block-section {
+  padding: var(--spacing-xxl) 0;
+}
+
+.block-section.dark-band {
+  background: var(--color-surface-dark);
+}
+
+.block-section.dark-band .title-md,
+.block-section.dark-band .display-sm:not(.quote-text) {
+  color: var(--color-on-dark);
+}
+
+.connector-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.reader-bottom-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.reader-bottom-nav .nav-group {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+@media (max-width: 768px) {
+  .reader-bottom-nav {
+    flex-direction: column;
+  }
+
+  .reader-bottom-nav .nav-group {
+    width: 100%;
+  }
+
+  .reader-bottom-nav .nav-group button {
+    flex: 1;
+  }
+}
